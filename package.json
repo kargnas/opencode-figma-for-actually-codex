@@ -1,0 +1,41 @@
+{
+  "name": "opencode-figma-for-actually-codex",
+  "version": "0.1.0",
+  "description": "Local MCP bridge that exposes the ChatGPT Figma connector to OpenCode without launching Codex.",
+  "type": "module",
+  "bin": {
+    "opencode-figma-for-actually-codex": "./bin/chatgpt-figma-mcp.mjs",
+    "chatgpt-figma-mcp": "./bin/chatgpt-figma-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "opencode.example.jsonc"
+  ],
+  "scripts": {
+    "check": "node --check bin/chatgpt-figma-mcp.mjs && node --check test/smoke.mjs",
+    "smoke": "node test/smoke.mjs",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "mcp",
+    "figma",
+    "chatgpt",
+    "codex"
+  ],
+  "author": "kargnas",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kargnas/opencode-figma-for-actually-codex.git"
+  },
+  "homepage": "https://github.com/kargnas/opencode-figma-for-actually-codex#readme",
+  "bugs": {
+    "url": "https://github.com/kargnas/opencode-figma-for-actually-codex/issues"
+  }
+}
